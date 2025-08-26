@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Adivina el número</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      font-size: 16px;
+    }
+    #resultado {
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1> Adivina el número</h1>
+  <p>Elige un número entre 1 y 100.</p>
+
+  <input type="number" id="guess" placeholder="Escribe tu número">
+  <button onclick="adivinar()">Probar</button>
+  <button onclick="reiniciar()">Reiniciar</button>
+
+  <p id="resultado"></p>
+  <p id="usados"></p>
+
+  <script>
+    let numero;
+    let intentos;
+    let usados;
+
+    function iniciarJuego() {
+      numero = Math.floor(Math.random() * 100) + 1;
+      intentos = 10;
+      usados = [];
+      document.getElementById("resultado").innerText = "";
+      document.getElementById("usados").innerText = "";
+      document.getElementById("guess").value = "";
+    }
+
+    function adivinar() {
+      let guess = parseInt(document.getElementById("guess").value);
+
+      if (isNaN(guess)) {
+        document.getElementById("resultado").innerText = "Escribe un número válido.";
+        return;
+      }
+
+      if (usados.includes(guess)) {
+        document.getElementById("resultado").innerText = "Ya probaste ese número.";
+        return;
+      }
+
+      usados.push(guess);
+      intentos--;
+
+      if (guess === numero) {
+        document.getElementById("resultado").innerText = "Adivinaste el número.";
+      } else if (intentos === 0) {
+        document.getElementById("resultado").innerText = "Te quedaste sin intentos. El número era " + numero;
+      } else if (guess < numero) {
+        document.getElementById("resultado").innerText = "El número es más grande. Intentos restantes: " + intentos;
+      } else {
+        document.getElementById("resultado").innerText = "El número es más pequeño. Intentos restantes: " + intentos;
+      }
+
+      document.getElementById("usados").innerText = "Números usados: " + usados.join(", ");
+    }
+
+    function reiniciar() {
+      iniciarJuego();
+    }
+
+    iniciarJuego();
+  </script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Curriculum Vitae</title>
+  <!-- Import Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --main-color: #2c3e50; 
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f8f9fa; 
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: var(--main-color);
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 5px solid #3498db; 
+    }
+
+    header img {
+      width: 150px; /* Modificar tamaño imagen */
+      height: auto;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+    }
+
+    section {
+      margin: 20px;
+      padding: 20px;
+      border: 2px solid #bdc3c7; 
+      border-radius: 10px;
+      background-color: #ffffff; /* fondo div */
+    }
+
+    h2 {
+      color: var(--main-color); /* usar variable */
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+
+    .skills span, .software span, .languages span {
+      display: block;
+      margin: 5px 0;
+    }
+
+    /* Herencia de estilos */
+    .references {
+      color: #8e44ad; 
+      font-size: 18px; /* cambiar tamaño de fuente */
+    }
+
+    .references p {
+      color: inherit;
+      font-size: inherit;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="imagenes/named.png" alt="Profile Photo">
+    <h1>Alan Michel Rodriguez Tarula</h1>
+    <p>Phone: +33 36 03 65 41 | Age: 24 | Nationality: Mexican</p>
+    <p>Contact: alan.rodriguez7479@alumnos.udg.mx</p>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <p>Computer Engineering (Ongoing)</p>
+    <p>High School Diploma - Centro Universitario De Monterrey (CUDEM)</p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <span>HTML 10%</span>
+    <span>C++ - 50%</span>
+    <span>Python - 70%</span>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <p>None</p>
+  </section>
+
+  <section>
+    <h2>Project Experience</h2>
+    <p>Independent database development</p>
+    <p>Project prototypes (Tacos CUCEI, Nutripet)</p>
+  </section>
+
+  <section>
+    <h2>Professional Interests</h2>
+    <p>Artificial Intelligence, Web Development, Cybersecurity, Database</p>
+  </section>
+
+  <section class="software">
+    <h2>Software Knowledge</h2>
+    <span>Visual Studio Code - 60%</span>
+    <span>C++ - 40%</span>
+    <span>Python - 70%</span>
+  </section>
+
+  <section class="languages">
+    <h2>Languages</h2>
+    <span>English - 45%</span>
+    <span>Spanish - 100%</span>
+  </section>
+
+  <section class="references">
+    <h2>Personal References</h2>
+    <p>JUAN BERNARDO MORALES CASTANED - Professor, CUCEI</p>
+    <p>JOSE JUAN MEZA ESPINOSA - Professor, CUCEI</p>
+  </section>
+
+</body>
+</html>
